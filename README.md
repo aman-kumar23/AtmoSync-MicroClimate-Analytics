@@ -25,6 +25,9 @@ An advanced data analytics project focused on evaluating IoT sensor telemetry da
 3. feature_engineering.py : Calculates spoilage_risk_score, spoilage_risk_tier, and arbitrage_margin_per_kg, and exports processed_atmosync_data.csv.
 4. data_analysis.py : Generates analytical summaries by container ID and agricultural commodity to support decision-making.
 
+## Project Report & Dashboard Update:
+Completed the AtmoSync project report and Power BI dashboard covering spoilage risk tiers, container telemetry, and commodity arbitrage margin analysis.
+
 
 
 
