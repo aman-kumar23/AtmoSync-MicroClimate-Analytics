@@ -28,6 +28,9 @@ An advanced data analytics project focused on evaluating IoT sensor telemetry da
 ## Project Report & Dashboard Update:
 Completed the AtmoSync project report and Power BI dashboard covering spoilage risk tiers, container telemetry, and commodity arbitrage margin analysis.
 
+## Presentation Deck Added:
+Uploaded the 10-slide AtmoSync presentation covering pipeline steps, spoilage risk tiers, commodity comparison, Power BI visuals, and recommendations.
+
 
 
 
