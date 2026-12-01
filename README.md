@@ -31,6 +31,9 @@ Completed the AtmoSync project report and Power BI dashboard covering spoilage r
 ## Presentation Deck Added:
 Uploaded the 10-slide AtmoSync presentation covering pipeline steps, spoilage risk tiers, commodity comparison, Power BI visuals, and recommendations.
 
+## Commodity Thresholds & Risk Methodology:
+Documented commodity-specific temperature thresholds (Berries 4 °C, Avocados 10 °C, Bananas 14 °C) and risk scoring tiers (Low < 0.40, Medium 0.40–0.75, High >= 0.75).
+
 
 
 
