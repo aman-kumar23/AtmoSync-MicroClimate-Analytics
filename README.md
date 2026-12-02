@@ -5,18 +5,13 @@ An advanced data analytics project focused on evaluating IoT sensor telemetry da
 
 ## Deliverables & Scope
 * IoT Sensor Telemetry Analysis: Tracking container conditions (temperature, humidity, vibration) during transit across primary and secondary corridors.
-
 * Commodity Price Impact: Assessing price fluctuations and spoilage risks for agricultural commodities (Avocados, Berries, Bananas, Mangoes).
-
 * Automation & Scripting: Python-based simulation iot_simulator.py generating telemetry logs.
 
 ## Pipeline & Key Metrics
 * Data Cleaning (data_cleaning.py): Checks for missing values, parses timestamps, checks duplicate telemetry rows, and      validates temperature ranges across 5000 telemetry rows and 4 pricing rows.
-
 * Feature Engineering (feature_engineering.py): Merges telemetry and pricing data, calculates spoilage_risk_score and arbitrage_margin_per_kg , groups spoilage_risk_tier (Low, Medium, High), and saves processed_atmosync_data.csv.
-
 * Analytics Summary (data_analysis.py): Prints dataset info along with top high-risk containers and commodity-wise spoilage and arbitrage summaries.
-
 * Power BI Dashboard (Atmosync-microclimate-dashboard.pbix): Visualizes container micro-climate trends, risk tiers, and market arbitrage opportunities.
 
 ## Repository Structure & Execution Flow
@@ -33,6 +28,9 @@ Uploaded the 10-slide AtmoSync presentation covering pipeline steps, spoilage ri
 
 ## Commodity Thresholds & Risk Methodology:
 Documented commodity-specific temperature thresholds (Berries 4 °C, Avocados 10 °C, Bananas 14 °C) and risk scoring tiers (Low < 0.40, Medium 0.40–0.75, High >= 0.75).
+
+## Key Analytical Findings:
+Analysis across 5,000 telemetry readings shows 20.8% High-risk events, with Berries averaging a 0.868 spoilage risk score compared to 0.105 for Bananas.
 
 
 
