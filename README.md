@@ -32,6 +32,9 @@ Documented commodity-specific temperature thresholds (Berries 4 °C, Avocados 10
 ## Key Analytical Findings:
 Analysis across 5,000 telemetry readings shows 20.8% High-risk events, with Berries averaging a 0.868 spoilage risk score compared to 0.105 for Bananas.
 
+## Container & Corridor Insights:
+All three transit containers operate around 14–15 °C on average, making commodity temperature sensitivity the primary driver of spoilage risk across corridors.
+
 
 
 
