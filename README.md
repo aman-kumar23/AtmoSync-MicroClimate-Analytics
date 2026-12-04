@@ -35,6 +35,9 @@ Analysis across 5,000 telemetry readings shows 20.8% High-risk events, with Berr
 ## Container & Corridor Insights:
 All three transit containers operate around 14–15 °C on average, making commodity temperature sensitivity the primary driver of spoilage risk across corridors.
 
+## Market Arbitrage Margin Insights:
+Secondary market pricing runs 28–36% lower than primary market rates across commodities, highlighting the need to protect higher-value primary corridor shipments.
+
 
 
 
