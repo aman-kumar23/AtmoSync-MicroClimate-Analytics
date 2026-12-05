@@ -38,6 +38,9 @@ All three transit containers operate around 14–15 °C on average, making commo
 ## Market Arbitrage Margin Insights:
 Secondary market pricing runs 28–36% lower than primary market rates across commodities, highlighting the need to protect higher-value primary corridor shipments.
 
+## Power BI Dashboard Highlights:
+The interactive Power BI report tracks container KPIs, spoilage risk distributions, commodity-wise price margins, and origin-level filtering for operational review.
+
 
 
 
