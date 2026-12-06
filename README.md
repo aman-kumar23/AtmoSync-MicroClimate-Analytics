@@ -41,6 +41,9 @@ Secondary market pricing runs 28–36% lower than primary market rates across co
 ## Power BI Dashboard Highlights:
 The interactive Power BI report tracks container KPIs, spoilage risk distributions, commodity-wise price margins, and origin-level filtering for operational review.
 
+## Operational Recommendations:
+Prioritize strict cold-chain cooling near 4 °C for Berries, configure commodity-specific temperature alerts, and maintain routine monitoring for Avocados and Bananas.
+
 
 
 
