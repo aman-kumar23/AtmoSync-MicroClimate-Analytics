@@ -44,6 +44,9 @@ The interactive Power BI report tracks container KPIs, spoilage risk distributio
 ## Operational Recommendations:
 Prioritize strict cold-chain cooling near 4 °C for Berries, configure commodity-specific temperature alerts, and maintain routine monitoring for Avocados and Bananas.
 
+## Limitations & Future Scope:
+Current results use simulated telemetry with static timestamps; future iterations can integrate live IoT sensor feeds and cumulative time-series spoilage modeling.
+
 
 
 
